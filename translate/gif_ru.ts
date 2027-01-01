@@ -4,7 +4,6 @@
 <context>
     <name>About</name>
     <message>
-        <location filename="../src/editor/about.cpp" line="31"/>
         <source>GIF editor.
 
 Version: %1
@@ -14,7 +13,7 @@ Author - Igor Mironchik (igor.mironchik at gmail dot com).
 Copyright (c) 2026 Igor Mironchik.
 
 Licensed under GNU GPL 3.0.</source>
-        <translation>Редактор GIF.
+        <translation type="vanished">Редактор GIF.
 
 Версия: %1
 
@@ -24,11 +23,48 @@ Copyright (c) 2026 Igor Mironchik.
 
 Лицензировано под GNU GPL 3.0.</translation>
     </message>
+    <message>
+        <source>GIF editor.
+
+Version: %1
+
+Author - Igor Mironchik (igor.mironchik at gmail dot com).
+
+Licensed under GNU GPL 3.0.</source>
+        <translation type="vanished">Редактор GIF.
+
+Версия: %1
+
+Автор - Игорь Мирончик (igor.mironchik at gmail dot com).
+
+Лицензировано под GNU GPL 3.0.</translation>
+    </message>
+    <message>
+        <location filename="../src/editor/about.cpp" line="31"/>
+        <source>GIF editor.
+
+Version: %1
+
+Author - Igor Mironchik (igor.mironchik at gmail dot com).
+
+Copyright (c) 2027 Igor Mironchik.
+
+Licensed under GNU GPL 3.0.</source>
+        <translation>Редактор GIF.
+
+Версия: %1
+
+Автор - Игорь Мирончик (igor.mironchik at gmail dot com).
+
+Copyright (c) 2027 Igor Mironchik.
+
+Лицензировано под GNU GPL 3.0.</translation>
+    </message>
 </context>
 <context>
     <name>AboutState</name>
     <message>
-        <location filename="../src/editor/uistates.cpp" line="165"/>
+        <location filename="../src/editor/uistates.cpp" line="163"/>
         <source>GIF Editor</source>
         <translation>Редактор GIF</translation>
     </message>
@@ -153,282 +189,287 @@ Copyright (c) 2026 Igor Mironchik.
         <translation>Редактор GIF - %1[*] - #%2</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="206"/>
+        <location filename="../src/editor/mainwindow.cpp" line="209"/>
         <source>&amp;File</source>
         <translation>&amp;Файл</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="209"/>
+        <location filename="../src/editor/mainwindow.cpp" line="212"/>
         <source>Open</source>
         <translation>Открыть</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="210"/>
+        <location filename="../src/editor/mainwindow.cpp" line="213"/>
         <source>Ctrl+O</source>
         <translation>Ctrl+O</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="216"/>
+        <location filename="../src/editor/mainwindow.cpp" line="219"/>
         <source>Save</source>
         <translation>Сохранить</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="217"/>
+        <location filename="../src/editor/mainwindow.cpp" line="220"/>
         <source>Ctrl+S</source>
         <translation>Ctrl+S</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="222"/>
+        <location filename="../src/editor/mainwindow.cpp" line="225"/>
         <location filename="../src/recorder/mainwindow.cpp" line="510"/>
         <source>Save As</source>
         <translation>Сохранить как</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="228"/>
+        <location filename="../src/editor/mainwindow.cpp" line="231"/>
         <source>Quit</source>
         <translation>Выход</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="229"/>
+        <location filename="../src/editor/mainwindow.cpp" line="232"/>
         <source>Ctrl+Q</source>
         <translation>Ctrl+Q</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="235"/>
+        <location filename="../src/editor/mainwindow.cpp" line="238"/>
         <source>Crop</source>
         <translation>Обрезать</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="237"/>
+        <location filename="../src/editor/mainwindow.cpp" line="240"/>
         <source>Ctrl+C</source>
         <translation>Ctrl+C</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="244"/>
+        <location filename="../src/editor/mainwindow.cpp" line="247"/>
         <source>Insert text</source>
         <translation>Вставить текст</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="246"/>
+        <location filename="../src/editor/mainwindow.cpp" line="249"/>
         <source>Ctrl+T</source>
         <translation>Ctrl+T</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="253"/>
+        <location filename="../src/editor/mainwindow.cpp" line="256"/>
         <source>Draw rectangle</source>
         <translation>Нарисовать прямоугольник</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="255"/>
+        <location filename="../src/editor/mainwindow.cpp" line="258"/>
         <source>Ctrl+R</source>
         <translation>Ctrl+R</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="262"/>
+        <location filename="../src/editor/mainwindow.cpp" line="265"/>
         <source>Draw arrow</source>
         <translation>Нарисовать стрелку</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="264"/>
+        <location filename="../src/editor/mainwindow.cpp" line="267"/>
         <source>Ctrl+A</source>
         <translation>Ctrl+A</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="278"/>
+        <location filename="../src/editor/mainwindow.cpp" line="281"/>
         <source>Play</source>
         <translation>Проиграть</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="306"/>
+        <location filename="../src/editor/mainwindow.cpp" line="309"/>
         <source>&amp;Edit</source>
         <translation>&amp;Редактирование</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="312"/>
+        <location filename="../src/editor/mainwindow.cpp" line="315"/>
         <source>Tools</source>
         <translation>Инструменты</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="324"/>
+        <location filename="../src/editor/mainwindow.cpp" line="347"/>
         <source>Text</source>
         <translation>Текст</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="328"/>
+        <location filename="../src/editor/mainwindow.cpp" line="353"/>
         <source>Bold text</source>
         <translation>Жирный шрифт</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="332"/>
+        <location filename="../src/editor/mainwindow.cpp" line="357"/>
         <source>Italic text</source>
         <translation>Курсив</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="336"/>
+        <location filename="../src/editor/mainwindow.cpp" line="361"/>
         <source>Less font size</source>
         <translation>Уменьшить размер шрифта</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="340"/>
+        <location filename="../src/editor/mainwindow.cpp" line="365"/>
         <source>More font size</source>
         <translation>Увеличить размер шрифта</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="344"/>
+        <location filename="../src/editor/mainwindow.cpp" line="369"/>
         <source>Text color</source>
         <translation>Цвет текста</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="348"/>
+        <location filename="../src/editor/mainwindow.cpp" line="373"/>
         <source>Clear format</source>
         <translation>Очистить форматирование</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="352"/>
+        <location filename="../src/editor/mainwindow.cpp" line="377"/>
         <source>Finish text</source>
         <translation>Завершить текст</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="367"/>
-        <location filename="../src/editor/mainwindow.cpp" line="393"/>
+        <location filename="../src/editor/mainwindow.cpp" line="414"/>
+        <location filename="../src/editor/mainwindow.cpp" line="455"/>
         <source>Drawing</source>
         <translation>Рисование</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="371"/>
+        <location filename="../src/editor/mainwindow.cpp" line="420"/>
         <source>Stroke color</source>
         <translation>Цвет линии</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="375"/>
+        <location filename="../src/editor/mainwindow.cpp" line="424"/>
         <source>Fill color</source>
         <translation>Цвет заливки</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="379"/>
+        <location filename="../src/editor/mainwindow.cpp" line="428"/>
         <source>Pen width</source>
         <translation>Толщина линии</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="404"/>
+        <location filename="../src/editor/mainwindow.cpp" line="478"/>
         <source>&amp;Settings</source>
         <translation>&amp;Настройки</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="412"/>
-        <location filename="../src/editor/mainwindow.cpp" line="1262"/>
+        <location filename="../src/editor/mainwindow.cpp" line="486"/>
+        <location filename="../src/editor/mainwindow.cpp" line="1289"/>
         <location filename="../src/recorder/mainwindow.cpp" line="117"/>
         <location filename="../src/recorder/mainwindow.cpp" line="1207"/>
         <source>Light Mode</source>
         <translation>Дневной режим</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="412"/>
-        <location filename="../src/editor/mainwindow.cpp" line="1258"/>
+        <location filename="../src/editor/mainwindow.cpp" line="486"/>
+        <location filename="../src/editor/mainwindow.cpp" line="1285"/>
         <location filename="../src/recorder/mainwindow.cpp" line="117"/>
         <location filename="../src/recorder/mainwindow.cpp" line="1203"/>
         <source>Dark Mode</source>
         <translation>Ночной режим</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="419"/>
+        <location filename="../src/editor/mainwindow.cpp" line="493"/>
         <source>Settings</source>
         <translation>Настройки</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="423"/>
+        <location filename="../src/editor/mainwindow.cpp" line="497"/>
         <source>&amp;Help</source>
         <translation>&amp;Справка</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="424"/>
+        <location filename="../src/editor/mainwindow.cpp" line="498"/>
         <source>About</source>
         <translation>О приложении</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="426"/>
+        <location filename="../src/editor/mainwindow.cpp" line="500"/>
         <source>About Qt</source>
         <translation>О Qt</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="431"/>
+        <location filename="../src/editor/mainwindow.cpp" line="505"/>
         <source>Licenses</source>
         <translation>Лицензии</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="436"/>
+        <location filename="../src/editor/mainwindow.cpp" line="510"/>
         <source>Tips &amp;&amp; Tricks</source>
         <translation>Советы &amp;&amp; рекомендации</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="581"/>
+        <location filename="../src/editor/mainwindow.cpp" line="660"/>
         <source>GIF editor is busy...</source>
         <translation>Редактор GIF занят...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="582"/>
+        <location filename="../src/editor/mainwindow.cpp" line="661"/>
         <source>GIF editor is busy.
 Do you want to terminate the application?</source>
         <translation>Редактор GIF занят.
 Вы хотите прервать приложение?</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="638"/>
-        <location filename="../src/editor/mainwindow.cpp" line="727"/>
+        <location filename="../src/editor/mainwindow.cpp" line="717"/>
+        <location filename="../src/editor/mainwindow.cpp" line="806"/>
         <source>GIF was changed...</source>
         <translation>GIF был изменен...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="639"/>
+        <location filename="../src/editor/mainwindow.cpp" line="718"/>
         <source>&quot;%1&quot; was changed.
 Do you want to save it?</source>
         <translation>&quot;%1&quot; был изменен.
 Вы хотите сохранить его?</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="658"/>
+        <location filename="../src/editor/mainwindow.cpp" line="737"/>
         <source>Open GIF...</source>
         <translation>Открыть GIF...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="660"/>
-        <location filename="../src/editor/mainwindow.cpp" line="706"/>
+        <location filename="../src/editor/mainwindow.cpp" line="739"/>
+        <location filename="../src/editor/mainwindow.cpp" line="785"/>
         <location filename="../src/recorder/mainwindow.cpp" line="510"/>
         <source>GIF (*.gif)</source>
         <translation>GIF (*.gif)</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="683"/>
+        <location filename="../src/editor/mainwindow.cpp" line="762"/>
         <source>Saving GIF...</source>
         <translation>Сохранение GIF...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="693"/>
+        <location filename="../src/editor/mainwindow.cpp" line="772"/>
         <source>Can&apos;t save GIF...</source>
         <translation>Не удалось сохранить GIF...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="693"/>
+        <location filename="../src/editor/mainwindow.cpp" line="772"/>
         <source>Can&apos;t save GIF image with no frames.</source>
         <translation>Не удалось сохранить GIF без кадров.</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="700"/>
+        <location filename="../src/editor/mainwindow.cpp" line="779"/>
         <source>Failed to save GIF...</source>
         <translation>Ошибка сохранения GIF...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="700"/>
+        <location filename="../src/editor/mainwindow.cpp" line="779"/>
         <source>Out of memory.</source>
         <translation>Память израсходована.</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="706"/>
+        <location filename="../src/editor/mainwindow.cpp" line="785"/>
         <source>Choose file to save to...</source>
         <translation>Выберите имя файла для сохранения...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="1178"/>
+        <location filename="../src/editor/mainwindow.cpp" line="949"/>
+        <source>GIF editor.&lt;br /&gt;&lt;br /&gt;Version: %1&lt;br /&gt;&lt;br /&gt;Author - Igor Mironchik (&lt;a href=&quot;mailto:igor.mironchik@gmail.com&quot;&gt;igor.mironchik at gmail.com&lt;/a&gt;).&lt;br /&gt;&lt;br /&gt;Copyright (c) 2027 Igor Mironchik.&lt;br /&gt;&lt;br /&gt;Licensed under GNU GPL 3.0.</source>
+        <translation>Редактор GIF.&lt;br /&gt;&lt;br /&gt;Версия: %1&lt;br /&gt;&lt;br /&gt;Автор - Игорь Мирончик (&lt;a href=&quot;mailto:igor.mironchik@gmail.com&quot;&gt;igor.mironchik at gmail.com&lt;/a&gt;).&lt;br /&gt;&lt;br /&gt;Copyright (c) 2027 Igor Mironchik.&lt;br /&gt;&lt;br /&gt;Лицензировано под GNU GPL 3.0.</translation>
+    </message>
+    <message>
+        <location filename="../src/editor/mainwindow.cpp" line="1205"/>
         <source>&lt;b&gt;Time:&lt;/b&gt; %1 &lt;b&gt;Total Duration:&lt;/b&gt; %2 &lt;b&gt;Current Frame:&lt;/b&gt; #%3</source>
         <translation>&lt;b&gt;Время:&lt;/b&gt; %1 &lt;b&gt;Общая продолжительность:&lt;/b&gt; %2 &lt;b&gt;Текущий кадр:&lt;/b&gt; #%3</translation>
     </message>
@@ -438,58 +479,57 @@ Do you want to save it?</source>
         <translation>Редактор GIF - %1[*]</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="728"/>
+        <location filename="../src/editor/mainwindow.cpp" line="807"/>
         <source>GIF was changed. Do you want to save changes?</source>
         <translation>GIF был изменен. Вы хотите сохранить изменения?</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="803"/>
+        <location filename="../src/editor/mainwindow.cpp" line="860"/>
         <source>Cropping GIF...</source>
         <translation>Обрезка GIF...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="850"/>
+        <location filename="../src/editor/mainwindow.cpp" line="907"/>
         <source>Drawing rectangle...</source>
         <translation>Рисую прямоугольник...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="862"/>
+        <location filename="../src/editor/mainwindow.cpp" line="919"/>
         <source>Drawing arrow...</source>
         <translation>Рисую стрелку...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="891"/>
+        <location filename="../src/editor/mainwindow.cpp" line="948"/>
         <source>About GIF editor</source>
         <translation>О редакторе GIF</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="892"/>
         <source>GIF editor.&lt;br /&gt;&lt;br /&gt;Version: %1&lt;br /&gt;&lt;br /&gt;Author - Igor Mironchik (&lt;a href=&quot;mailto:igor.mironchik@gmail.com&quot;&gt;igor.mironchik at gmail.com&lt;/a&gt;).&lt;br /&gt;&lt;br /&gt;Copyright (c) 2026 Igor Mironchik.&lt;br /&gt;&lt;br /&gt;Licensed under GNU GPL 3.0.</source>
-        <translation>Редактор GIF.&lt;br /&gt;&lt;br /&gt;Версия: %1&lt;br /&gt;&lt;br /&gt;Автор - Игорь Мирончик (&lt;a href=&quot;mailto:igor.mironchik@gmail.com&quot;&gt;igor.mironchik at gmail.com&lt;/a&gt;).&lt;br /&gt;&lt;br /&gt;Copyright (c) 2026 Igor Mironchik.&lt;br /&gt;&lt;br /&gt;Лицензировано под GNU GPL 3.0.</translation>
+        <translation type="vanished">Редактор GIF.&lt;br /&gt;&lt;br /&gt;Версия: %1&lt;br /&gt;&lt;br /&gt;Автор - Игорь Мирончик (&lt;a href=&quot;mailto:igor.mironchik@gmail.com&quot;&gt;igor.mironchik at gmail.com&lt;/a&gt;).&lt;br /&gt;&lt;br /&gt;Copyright (c) 2026 Igor Mironchik.&lt;br /&gt;&lt;br /&gt;Лицензировано под GNU GPL 3.0.</translation>
     </message>
     <message>
         <source>Stop</source>
         <translation type="vanished">Остановить</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="999"/>
+        <location filename="../src/editor/mainwindow.cpp" line="1054"/>
         <source>Drawing text...</source>
         <translation>Рисую текст...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="1088"/>
-        <location filename="../src/editor/mainwindow.cpp" line="1132"/>
-        <location filename="../src/editor/mainwindow.cpp" line="1158"/>
+        <location filename="../src/editor/mainwindow.cpp" line="1115"/>
+        <location filename="../src/editor/mainwindow.cpp" line="1159"/>
+        <location filename="../src/editor/mainwindow.cpp" line="1185"/>
         <source>Preparing tape...</source>
         <translation>Подготовка ленты кадров...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="1106"/>
+        <location filename="../src/editor/mainwindow.cpp" line="1133"/>
         <source>Unable to load GIF...</source>
         <translation>Не удалось загрузить GIF...</translation>
     </message>
     <message>
-        <location filename="../src/editor/mainwindow.cpp" line="1107"/>
+        <location filename="../src/editor/mainwindow.cpp" line="1134"/>
         <source>Unable to load GIF file. File &quot;%1&quot; is corrupted.</source>
         <translation>Не удалось загрузить GIF файл. Файл &quot;%1&quot; поврежден.</translation>
     </message>
@@ -566,12 +606,12 @@ Do you want to terminate the application?</source>
 <context>
     <name>PlayingState</name>
     <message>
-        <location filename="../src/editor/uistates.cpp" line="194"/>
+        <location filename="../src/editor/uistates.cpp" line="192"/>
         <source>Stop</source>
         <translation>Остановить</translation>
     </message>
     <message>
-        <location filename="../src/editor/uistates.cpp" line="209"/>
+        <location filename="../src/editor/uistates.cpp" line="207"/>
         <source>Play</source>
         <translation>Проиграть</translation>
     </message>
@@ -599,12 +639,12 @@ Do you want to terminate the application?</source>
         <translation>Выберите мышью облать для стрелки, когда будете готовы - нажмите Enter. Вы можете выбрать любой кадр на ленте, чтобы применить срелку на нем. Если вы нажали на кадр, но не хотите, чтобы стрелка была на нем - снимите галочку с кадра на ленте. Нажмите Escape для отмены.</translation>
     </message>
     <message>
-        <location filename="../src/recorder/main.cpp" line="83"/>
+        <location filename="../src/recorder/main.cpp" line="79"/>
         <source>Unable to start application</source>
         <translation>Не удалось запустить приложение</translation>
     </message>
     <message>
-        <location filename="../src/recorder/main.cpp" line="84"/>
+        <location filename="../src/recorder/main.cpp" line="80"/>
         <source>This application can work under X11 only, Wayland is not supported.</source>
         <translation>Это приложение может работать только в сессии X11, Wayland не поддерживается.</translation>
     </message>
@@ -691,7 +731,7 @@ Do you want to terminate the application?</source>
 <context>
     <name>TextFrame</name>
     <message>
-        <location filename="../src/editor/text.cpp" line="119"/>
+        <location filename="../src/editor/text.cpp" line="122"/>
         <source>Switch to text mode</source>
         <translation>Переключиться в режим набора текста</translation>
     </message>
@@ -766,8 +806,12 @@ Do you want to terminate the application?</source>
     </message>
     <message>
         <location filename="../src/recorder/mainwindow.cpp" line="165"/>
+        <source>GIF recorder.&lt;br /&gt;&lt;br /&gt;Version: %1&lt;br /&gt;&lt;br /&gt;Author - Igor Mironchik (&lt;a href=&quot;mailto:igor.mironchik@gmail.com&quot;&gt;igor.mironchik at gmail.com&lt;/a&gt;).&lt;br /&gt;&lt;br /&gt;Copyright (c) 2027 Igor Mironchik.&lt;br /&gt;&lt;br /&gt;Licensed under GNU GPL 3.0.</source>
+        <translation>GIF recorder.&lt;br /&gt;&lt;br /&gt;Версия: %1&lt;br /&gt;&lt;br /&gt;Автор - Игорь Мирончик (&lt;a href=&quot;mailto:igor.mironchik@gmail.com&quot;&gt;igor.mironchik at gmail.com&lt;/a&gt;).&lt;br /&gt;&lt;br /&gt;Copyright (c) 2027 Igor Mironchik.&lt;br /&gt;&lt;br /&gt;Лицензировано под GNU GPL 3.0.</translation>
+    </message>
+    <message>
         <source>GIF recorder.&lt;br /&gt;&lt;br /&gt;Version: %1&lt;br /&gt;&lt;br /&gt;Author - Igor Mironchik (&lt;a href=&quot;mailto:igor.mironchik@gmail.com&quot;&gt;igor.mironchik at gmail.com&lt;/a&gt;).&lt;br /&gt;&lt;br /&gt;Copyright (c) 2026 Igor Mironchik.&lt;br /&gt;&lt;br /&gt;Licensed under GNU GPL 3.0.</source>
-        <translation>GIF recorder.&lt;br /&gt;&lt;br /&gt;Версия: %1&lt;br /&gt;&lt;br /&gt;Автор - Игорь Мирончик (&lt;a href=&quot;mailto:igor.mironchik@gmail.com&quot;&gt;igor.mironchik at gmail.com&lt;/a&gt;).&lt;br /&gt;&lt;br /&gt;Copyright (c) 2026 Igor Mironchik.&lt;br /&gt;&lt;br /&gt;Лицензировано под GNU GPL 3.0.</translation>
+        <translation type="vanished">GIF recorder.&lt;br /&gt;&lt;br /&gt;Версия: %1&lt;br /&gt;&lt;br /&gt;Автор - Игорь Мирончик (&lt;a href=&quot;mailto:igor.mironchik@gmail.com&quot;&gt;igor.mironchik at gmail.com&lt;/a&gt;).&lt;br /&gt;&lt;br /&gt;Copyright (c) 2026 Igor Mironchik.&lt;br /&gt;&lt;br /&gt;Лицензировано под GNU GPL 3.0.</translation>
     </message>
     <message>
         <location filename="../src/recorder/mainwindow.cpp" line="309"/>

@@ -31,7 +31,7 @@ About::About(QWidget *parent)
     t->setText(tr("GIF editor.\n\n"
                   "Version: %1\n\n"
                   "Author - Igor Mironchik (igor.mironchik at gmail dot com).\n\n"
-                  "Copyright (c) 2026 Igor Mironchik.\n\n"
+                  "Copyright (c) 2027 Igor Mironchik.\n\n"
                   "Licensed under GNU GPL 3.0.")
                    .arg(c_version));
     l->addWidget(t);

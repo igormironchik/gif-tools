@@ -262,7 +262,7 @@ static const QString s_qgiflibLicense = QStringLiteral(
     "<p><b>qgiflib License</b></p>\n\n"
     "<p>MIT License</p>"
     "\n"
-    "<p>Copyright (c) 2026 Igor Mironchik (igor.mironchik at gmail.com)</p>"
+    "<p>Copyright (c) 2027 Igor Mironchik (igor.mironchik at gmail.com)</p>"
     "\n"
     "<p>Permission is hereby granted, free of charge, to any person obtaining a copy of "
     "this software and associated documentation files (the \"Software\"), to deal in the "

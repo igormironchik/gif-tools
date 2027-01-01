@@ -950,7 +950,7 @@ void MainWindow::about()
                        "Version: %1<br /><br />"
                        "Author - Igor Mironchik (<a href=\"mailto:igor.mironchik@gmail.com\">"
                        "igor.mironchik at gmail.com</a>).<br /><br />"
-                       "Copyright (c) 2026 Igor Mironchik.<br /><br />"
+                       "Copyright (c) 2027 Igor Mironchik.<br /><br />"
                        "Licensed under GNU GPL 3.0.")
                         .arg(c_version),
                     QMessageBox::NoButton,
